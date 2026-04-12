@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edge IIoT - Make By You</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif;}
+body {line-height: 1.6; color: #333; scroll-behavior: smooth;}
+a {text-decoration: none; color: inherit;}
+header {background: #0f3d91; color: #fff; padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000;}
+header .logo {font-size: 1.8rem; font-weight: bold;}
+nav ul {list-style: none; display: flex; gap: 25px;}
+nav ul li a:hover {color: #ffd700; transition: 0.3s;}
+.btn {background: #ffd700; color: #0f3d91; padding: 10px 20px; border-radius: 5px; font-weight: bold; transition: 0.3s;}
+.btn:hover {background: #e6c200;}
+.hero {background: url('https://images.unsplash.com/photo-1593642634315-48f5414c3ad9') no-repeat center center/cover; height: 100vh; display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; color: #fff; position: relative; overflow: hidden;}
+.hero h1 {font-size: 3rem; margin-bottom: 20px; text-shadow: 2px 2px 5px #000; opacity: 0; transform: translateY(-30px); transition: all 1s ease;}
+.hero p {font-size: 1.2rem; margin-bottom: 20px; opacity: 0; transform: translateY(30px); transition: all 1s ease 0.5s;}
+.hero .btn {opacity: 0; transform: scale(0.8); transition: all 0.5s ease 1s;}
+section {padding: 80px 50px;}
+.section-title {text-align: center; font-size: 2rem; margin-bottom: 50px; color: #0f3d91; position: relative;}
+.services, .industries {display: flex; flex-wrap: wrap; gap: 30px; justify-content: center;}
+.service-card, .industry-card {opacity: 0; transform: translateY(30px); transition: all 0.8s ease;}
+.service-card {background: #f5f5f5; padding: 30px; border-radius: 10px; width: 250px; text-align: center; cursor: pointer;}
+.service-card:hover {transform: translateY(-10px) scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.2);}
+.service-card h3 {margin-bottom: 15px; color: #0f3d91;}
+.industry-card {background: #0f3d91; color: #fff; padding: 30px; border-radius: 10px; width: 220px; text-align: center; cursor: pointer;}
+.industry-card:hover {transform: translateY(-10px) scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.2);}
+.contact-form {max-width: 600px; margin: 0 auto;}
+.contact-form input, .contact-form textarea {width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; transition: 0.3s;}
+.contact-form input:focus, .contact-form textarea:focus {border-color: #0f3d91; outline: none;}
+.contact-form button {background: #0f3d91; color: #fff; padding: 12px 20px; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; transition: 0.3s;}
+.contact-form button:hover {background: #06234b;}
+footer {background: #333; color: #fff; text-align: center; padding: 30px;}
+footer a {color: #ffd700; margin: 0 10px; transition: 0.3s;}
+footer a:hover {color: #fff;}
+@media(max-width:768px) {.services, .industries {flex-direction: column; align-items: center;}}
+/* Hero Animation */
+.show {opacity: 1 !important; transform: translateY(0) !important; transition: all 1s ease;}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Edge IIoT</div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#industries">Industries</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <a href="#contact" class="btn">Get a Quote</a>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <h1>Transforming Industrial & Smart Home Operations</h1>
+    <p>Make By You – Real-time insights, smart installations, and IoT solutions</p>
+    <a href="#contact" class="btn">Request a Demo</a>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+    <h2 class="section-title">Our Expertise</h2>
+    <div class="services">
+        <div class="service-card">
+            <h3>IoT Panel Installation</h3>
+            <p>Smart home and industrial IoT panels for efficient automation.</p>
+        </div>
+        <div class="service-card">
+            <h3>Field Instrument Installation</h3>
+            <p>Flowmeters, actuators, level & pressure instruments installed with precision.</p>
+        </div>
+        <div class="service-card">
+            <h3>Wiring & Integration</h3>
+            <p>Complete wiring solutions to connect devices and collect data seamlessly.</p>
+        </div>
+        <div class="service-card">
+            <h3>Smart Data Insights</h3>
+            <p>Analyze and visualize data for better decision-making in real-time.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Industries Section -->
+<section id="industries">
+    <h2 class="section-title">Industries We Serve</h2>
+    <div class="industries">
+        <div class="industry-card">Smart Homes</div>
+        <div class="industry-card">Industrial Automation</div>
+        <div class="industry-card">Manufacturing Plants</div>
+        <div class="industry-card">Energy & Utilities</div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-form">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="tel" placeholder="Your Phone" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Edge IIoT | Connect with us:</p>
+    <a href="#">LinkedIn</a> | <a href="#">Instagram</a> | <a href="#">Facebook</a>
+</footer>
+
+<script>
+// Animate hero text on page load
+window.addEventListener('load', () => {
+    document.querySelector('.hero h1').classList.add('show');
+    document.querySelector('.hero p').classList.add('show');
+    document.querySelector('.hero .btn').classList.add('show');
+});
+
+// Animate sections on scroll
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+}, { threshold: 0.2 });
+
+document.querySelectorAll('.service-card, .industry-card').forEach(el => {
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>
