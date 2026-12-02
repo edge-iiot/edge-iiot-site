@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,46 +6,222 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edge IIoT - Make By You</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
 <style>
 * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif;}
 body {line-height: 1.6; color: #333; scroll-behavior: smooth;}
 a {text-decoration: none; color: inherit;}
-header {background: #0f3d91; color: #fff; padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000;}
-header .logo {font-size: 1.8rem; font-weight: bold;}
+
+header {
+    background: #0f3d91;
+    color: #fff;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
 nav ul {list-style: none; display: flex; gap: 25px;}
 nav ul li a:hover {color: #ffd700; transition: 0.3s;}
-.btn {background: #ffd700; color: #0f3d91; padding: 10px 20px; border-radius: 5px; font-weight: bold; transition: 0.3s;}
+
+.btn {
+    background: #ffd700;
+    color: #0f3d91;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
 .btn:hover {background: #e6c200;}
-.hero {background: url('https://images.unsplash.com/photo-1593642634315-48f5414c3ad9') no-repeat center center/cover; height: 100vh; display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; color: #fff; position: relative; overflow: hidden;}
-.hero h1 {font-size: 3rem; margin-bottom: 20px; text-shadow: 2px 2px 5px #000; opacity: 0; transform: translateY(-30px); transition: all 1s ease;}
-.hero p {font-size: 1.2rem; margin-bottom: 20px; opacity: 0; transform: translateY(30px); transition: all 1s ease 0.5s;}
-.hero .btn {opacity: 0; transform: scale(0.8); transition: all 0.5s ease 1s;}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1593642634315-48f5414c3ad9') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px #000;
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: all 1s ease;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease 0.5s;
+}
+
+.hero .btn {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.5s ease 1s;
+}
+
 section {padding: 80px 50px;}
-.section-title {text-align: center; font-size: 2rem; margin-bottom: 50px; color: #0f3d91; position: relative;}
-.services, .industries {display: flex; flex-wrap: wrap; gap: 30px; justify-content: center;}
-.service-card, .industry-card {opacity: 0; transform: translateY(30px); transition: all 0.8s ease;}
-.service-card {background: #f5f5f5; padding: 30px; border-radius: 10px; width: 250px; text-align: center; cursor: pointer;}
-.service-card:hover {transform: translateY(-10px) scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.2);}
-.service-card h3 {margin-bottom: 15px; color: #0f3d91;}
-.industry-card {background: #0f3d91; color: #fff; padding: 30px; border-radius: 10px; width: 220px; text-align: center; cursor: pointer;}
-.industry-card:hover {transform: translateY(-10px) scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.2);}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 50px;
+    color: #0f3d91;
+    position: relative;
+}
+
+.services, .industries {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.service-card, .industry-card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.service-card {
+    background: #f5f5f5;
+    padding: 30px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    color: #0f3d91;
+}
+
+.industry-card {
+    background: #0f3d91;
+    color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.industry-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
 .contact-form {max-width: 600px; margin: 0 auto;}
-.contact-form input, .contact-form textarea {width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; transition: 0.3s;}
-.contact-form input:focus, .contact-form textarea:focus {border-color: #0f3d91; outline: none;}
-.contact-form button {background: #0f3d91; color: #fff; padding: 12px 20px; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; transition: 0.3s;}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #0f3d91;
+    outline: none;
+}
+
+.contact-form button {
+    background: #0f3d91;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
 .contact-form button:hover {background: #06234b;}
-footer {background: #333; color: #fff; text-align: center; padding: 30px;}
-footer a {color: #ffd700; margin: 0 10px; transition: 0.3s;}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+}
+
+footer a {
+    color: #ffd700;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
 footer a:hover {color: #fff;}
-@media(max-width:768px) {.services, .industries {flex-direction: column; align-items: center;}}
+
+@media(max-width:768px) {
+    .services, .industries {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .hero h1 {font-size: 2rem;}
+}
+
 /* Hero Animation */
-.show {opacity: 1 !important; transform: translateY(0) !important; transition: all 1s ease;}
+.show {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+    transition: all 1s ease;
+}
 </style>
 </head>
+
 <body>
 
+<!-- HEADER -->
 <header>
-    <div class="logo">Edge IIoT</div>
+
+    <div class="logo">
+        <img src="assets/Edgeiiot.png"
+             alt="Edge IIoT Logo"
+             style="height:55px; width:auto; vertical-align:middle;">
+    </div>
+
     <nav>
         <ul>
             <li><a href="#home">Home</a></li>
@@ -53,70 +230,176 @@ footer a:hover {color: #fff;}
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
+
     <a href="#contact" class="btn">Get a Quote</a>
+
 </header>
 
-<!-- Hero Section -->
+<!-- HERO SECTION -->
 <section class="hero" id="home">
+
     <h1>Transforming Industrial & Smart Home Operations</h1>
+
     <p>Make By You – Real-time insights, smart installations, and IoT solutions</p>
+
     <a href="#contact" class="btn">Request a Demo</a>
+
 </section>
 
-<!-- Services Section -->
+<!-- SERVICES SECTION -->
 <section id="services">
+
     <h2 class="section-title">Our Expertise</h2>
+
     <div class="services">
+
         <div class="service-card">
             <h3>IoT Panel Installation</h3>
             <p>Smart home and industrial IoT panels for efficient automation.</p>
         </div>
+
         <div class="service-card">
             <h3>Field Instrument Installation</h3>
             <p>Flowmeters, actuators, level & pressure instruments installed with precision.</p>
         </div>
+
         <div class="service-card">
             <h3>Wiring & Integration</h3>
             <p>Complete wiring solutions to connect devices and collect data seamlessly.</p>
         </div>
+
         <div class="service-card">
             <h3>Smart Data Insights</h3>
             <p>Analyze and visualize data for better decision-making in real-time.</p>
         </div>
+
     </div>
 </section>
 
-<!-- Industries Section -->
+<!-- INDUSTRIES SECTION -->
 <section id="industries">
+
     <h2 class="section-title">Industries We Serve</h2>
+
     <div class="industries">
+
         <div class="industry-card">Smart Homes</div>
         <div class="industry-card">Industrial Automation</div>
         <div class="industry-card">Manufacturing Plants</div>
         <div class="industry-card">Energy & Utilities</div>
+
     </div>
 </section>
 
-<!-- Contact Section -->
+<!-- CONTACT SECTION -->
 <section id="contact">
+
     <h2 class="section-title">Contact Us</h2>
+
     <div class="contact-form">
-        <form>
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <input type="tel" placeholder="Your Phone" required>
-            <textarea rows="5" placeholder="Your Message" required></textarea>
-            <button type="submit">Send Message</button>
+
+        <form id="edge-contact-form">
+
+            <!-- WEB3FORMS ACCESS KEY -->
+            <input type="hidden"
+                   name="access_key"
+                   value="cca646e3-d040-475e-a4d6-1df7f5b4d958">
+
+            <input type="hidden"
+                   name="subject"
+                   value="New Business Enquiry - Edge IIoT">
+
+            <input type="hidden"
+                   name="from_name"
+                   value="Edge IIoT Website">
+
+            <!-- SPAM PROTECTION -->
+            <input type="checkbox"
+                   name="botcheck"
+                   style="display:none;">
+
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   required>
+
+            <input type="tel"
+                   name="phone"
+                   placeholder="Your Phone"
+                   required>
+
+            <textarea name="message"
+                      rows="5"
+                      placeholder="Your Message"
+                      required></textarea>
+
+            <button type="submit" id="submit-btn">
+                Send Message
+            </button>
+
+            <p id="form-status"
+               style="margin-top:15px;"
+               role="status"
+               aria-live="polite"></p>
+
         </form>
+
+        <!-- EMAIL AND MOBILE CONTACT -->
+        <div style="text-align:center; margin-top:25px;">
+
+            <p style="margin-bottom:12px;">
+                Email:
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=edgeiotsolution@gmail.com"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   style="color:#0f3d91; font-weight:bold;">
+                    edgeiotsolution@gmail.com
+                </a>
+            </p>
+
+            <p style="margin-bottom:12px;">
+                Mobile:
+                <a href="tel:+917620639961"
+                   style="color:#0f3d91; font-weight:bold;">
+                    +91 7620639961
+                </a>
+            </p>
+
+            <p>
+                WhatsApp:
+                <a href="https://wa.me/917620639961"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   style="color:#0f3d91; font-weight:bold;">
+                    Chat with Edge IIoT
+                </a>
+            </p>
+
+        </div>
+
     </div>
+
 </section>
 
+<!-- FOOTER -->
 <footer>
+
     <p>© 2025 Edge IIoT | Connect with us:</p>
-    <a href="#">LinkedIn</a> | <a href="#">Instagram</a> | <a href="#">Facebook</a>
+
+    <a href="#">LinkedIn</a> |
+    <a href="#">Instagram</a> |
+    <a href="#">Facebook</a>
+
 </footer>
 
+<!-- ORIGINAL ANIMATIONS -->
 <script>
+
 // Animate hero text on page load
 window.addEventListener('load', () => {
     document.querySelector('.hero h1').classList.add('show');
@@ -136,6 +419,68 @@ const observer = new IntersectionObserver(entries => {
 document.querySelectorAll('.service-card, .industry-card').forEach(el => {
     observer.observe(el);
 });
+
+</script>
+
+<!-- WEB3FORMS CONTACT FORM SUBMISSION -->
+<script>
+
+const form = document.getElementById('edge-contact-form');
+
+form.addEventListener('submit', async function(event) {
+
+    event.preventDefault();
+
+    const button = document.getElementById('submit-btn');
+    const status = document.getElementById('form-status');
+
+    button.disabled = true;
+    button.textContent = 'Sending...';
+    status.textContent = '';
+
+    try {
+
+        const response = await fetch(
+            'https://api.web3forms.com/submit',
+            {
+                method: 'POST',
+                body: new FormData(form)
+            }
+        );
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+
+            status.style.color = 'green';
+            status.textContent =
+                'Thank you! Your message has been sent successfully. We will contact you soon.';
+
+            form.reset();
+
+        } else {
+
+            throw new Error(result.message || 'Submission failed');
+
+        }
+
+    } catch (error) {
+
+        status.style.color = 'red';
+        status.textContent =
+            'Unable to send your message. Please try again or contact us directly.';
+
+        console.error(error);
+
+    } finally {
+
+        button.disabled = false;
+        button.textContent = 'Send Message';
+
+    }
+
+});
+
 </script>
 
 </body>
